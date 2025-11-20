@@ -1,0 +1,177 @@
+[
+  {
+    "id": 1,
+    "nombre": "Impuesto Predial Urbano",
+    "categoria": "Tributos",
+    "descripcion": "El impuesto predial urbano es un tributo anual que deben cancelar los propietarios de predios urbanos.  Según la guía de tributos del Municipio de Guayaquil, el impuesto predial urbano es una de las obligaciones principales y se paga con el código catastral del predio【804222825092716†L100-L107】【804222825092716†L167-L172】.",
+    "url": "https://tramites4.guayaquil.gob.ec"
+  },
+  {
+    "id": 2,
+    "nombre": "Contribución Especial por Mejoras (CEM)",
+    "categoria": "Tributos",
+    "descripcion": "La contribución especial por mejoras (CEM) es un tributo municipal destinado a financiar obras de mejoramiento urbano.  En la guía de tributos de Guayaquil se ofrece el servicio de consulta y pago de CEM en línea【804222825092716†L126-L130】.",
+    "url": "https://tramites4.guayaquil.gob.ec"
+  },
+  {
+    "id": 3,
+    "nombre": "Patente Municipal",
+    "categoria": "Tributos",
+    "descripcion": "La patente municipal es un impuesto anual que pagan las personas naturales o jurídicas por el ejercicio de actividades económicas en el cantón.  El portal de tributos de Guayaquil permite consultar y pagar la patente en línea【804222825092716†L133-L136】.",
+    "url": "https://tramites4.guayaquil.gob.ec"
+  },
+  {
+    "id": 4,
+    "nombre": "Tasa de Habilitación",
+    "categoria": "Tributos",
+    "descripcion": "La tasa de habilitación es el valor que se paga para habilitar el funcionamiento de un establecimiento o negocio.  Se puede consultar y pagar esta tasa en la plataforma en línea del municipio de Guayaquil【804222825092716†L139-L141】.",
+    "url": "https://tramites4.guayaquil.gob.ec"
+  },
+  {
+    "id": 5,
+    "nombre": "Tasa de Edificaciones",
+    "categoria": "Tributos",
+    "descripcion": "La tasa de edificaciones está asociada a la emisión de permisos de construcción y a los servicios técnicos relacionados con edificaciones.  El portal del municipio permite consultar y pagar este valor en línea【804222825092716†L145-L147】.",
+    "url": "https://tramites4.guayaquil.gob.ec"
+  },
+  {
+    "id": 6,
+    "nombre": "Impuesto 1.5 por Mil",
+    "categoria": "Tributos",
+    "descripcion": "El impuesto denominado 1.5 por mil es un tributo municipal aplicado sobre el avalúo de determinados bienes.  En la página de tributos de Guayaquil se ofrece un enlace para consultar y pagar este impuesto【804222825092716†L151-L153】.",
+    "url": "https://tramites4.guayaquil.gob.ec"
+  },
+  {
+    "id": 7,
+    "nombre": "Impuesto a la Plusvalía",
+    "categoria": "Tributos",
+    "descripcion": "El impuesto a la plusvalía grava la ganancia obtenida en la transferencia de bienes inmuebles.  La guía de tributos municipal permite consultar y pagar el valor de la plusvalía【804222825092716†L157-L159】.",
+    "url": "https://tramites4.guayaquil.gob.ec"
+  },
+  {
+    "id": 8,
+    "nombre": "Contribución de Regeneración Urbana",
+    "categoria": "Tributos",
+    "descripcion": "La contribución de regeneración urbana se cobra para financiar proyectos de regeneración y mejoras urbanas.  Este valor puede consultarse y pagarse a través de la plataforma en línea de Guayaquil【804222825092716†L163-L165】.",
+    "url": "https://tramites4.guayaquil.gob.ec"
+  },
+  {
+    "id": 9,
+    "nombre": "Exoneración de Impuestos Prediales para Personas de la Tercera Edad y con Discapacidad",
+    "categoria": "Exoneraciones",
+    "descripcion": "Este trámite permite solicitar la exoneración del impuesto predial a personas mayores de 65 años o con discapacidad.  El portal gubernamental explica que el beneficio garantiza la aplicación de los beneficios tributarios y concede exoneraciones de hasta el 100 % para las personas de la tercera edad y del 50 % para las personas con discapacidad【369448791489221†L26-L33】.",
+    "url": "https://www.gob.ec/gadmcd/tramites/exoneracion-impuestos-prediales-tercera-edad-discapacidad"
+  },
+  {
+    "id": 10,
+    "nombre": "Emisión de Certificado de Uso de Suelo",
+    "categoria": "Urbanismo",
+    "descripcion": "El certificado de uso de suelo confirma que la actividad propuesta es compatible con el uso permitido para un sector según la planificación y la ordenanza territorial.  Según el Gobierno Autónomo de El Empalme, este certificado es obligatorio para que las actividades económicas o recreativas sean compatibles con el uso de suelo establecido【430646856562087†L26-L37】.",
+    "url": "https://www.gob.ec/gadcee/tramites/emision-certificado-uso-suelo"
+  },
+  {
+    "id": 11,
+    "nombre": "Permiso de Obra Menor",
+    "categoria": "Construcción",
+    "descripcion": "El permiso de obra menor autoriza la ejecución de pequeñas obras civiles en un predio, como cubiertas, pérgolas, cisternas o cercas.  El Gobierno Municipal del cantón Daule detalla que estas obras deben cumplir con la ordenanza vigente y con los requisitos técnicos establecidos【540030992652861†L26-L31】.",
+    "url": "https://www.gob.ec/gadmc-daule/tramites/emision-permiso-obra-menor"
+  },
+  {
+    "id": 12,
+    "nombre": "Aprobación de Planos para Viviendas, Edificaciones y Fraccionamientos",
+    "categoria": "Construcción",
+    "descripcion": "Este trámite permite obtener la aprobación de planos arquitectónicos y estructurales de viviendas, edificaciones y fraccionamientos una vez obtenida la línea de fábrica.  El Gobierno Municipal del cantón Biblián señala que los ciudadanos deben presentar la documentación de sus proyectos para recibir la aprobación de planos【944986554092018†L27-L31】.",
+    "url": "https://www.gob.ec/gadmc-biblian/tramites/aprobacion-planos-viviendas-edificaciones-fraccionamientos"
+  },
+  {
+    "id": 13,
+    "nombre": "Creación y Unificación de Predios en el Distrito Metropolitano de Quito",
+    "categoria": "Catastro",
+    "descripcion": "El trámite de creación de predios permite solicitar la creación o unificación de lotes en el sistema catastral de Quito.  Según el portal del Gobierno Autónomo del Distrito Metropolitano, el trámite incluye la unificación de lotes contiguos y la creación de registros gráficos y alfanuméricos para predios que no existen en el sistema【255443785495549†L29-L38】.",
+    "url": "https://www.gob.ec/gaddmq/tramites/creacion-predios-distrito-metropolitano-quito"
+  },
+  {
+    "id": 14,
+    "nombre": "Impuesto a las Alcabalas",
+    "categoria": "Tributos",
+    "descripcion": "El impuesto a las alcabalas es un tributo municipal que se genera al transferir el dominio de un bien inmueble.  La guía oficial explica que para pagarlo se necesita un expediente aprobado, un formulario de liquidación de alcabalas y el aviso del notario de la transferencia de dominio【616965981383341†L26-L59】.",
+    "url": "https://www.gob.ec/gadmcm/tramites/impuesto-alcabalas"
+  },
+  {
+    "id": 15,
+    "nombre": "Código Electrónico de Pago (CEP)",
+    "categoria": "Tributos",
+    "descripcion": "El Código Electrónico de Pago (CEP) es un número único que identifica la deuda de un impuesto o rubro municipal y permite realizar el pago en línea.  Al obtener el CEP, el contribuyente puede cancelar impuestos como el 1.5 por mil, la patente, la tasa de habilitación, edificaciones y alcabalas【804222825092716†L273-L283】.",
+    "url": "https://tramites4.guayaquil.gob.ec"
+  },
+  {
+    "id": 16,
+    "nombre": "Permiso de Rotura de Pavimento (Quito)",
+    "categoria": "Obras Públicas",
+    "descripcion": "Autoriza la rotura de pavimento o levantamiento de adoquines dentro del Distrito Metropolitano de Quito para realizar trabajos como conexiones de servicios.  La Empresa Metropolitana de Movilidad y Obras Públicas (EPMMOP) otorga este permiso a propietarios de inmuebles o negocios que requieran intervenir la vía【87514956723893†L26-L37】.",
+    "url": "https://www.gob.ec/gaddmq/tramites/permiso-rotura-pavimento-distrito-metropolitano-quito"
+  },
+  {
+    "id": 17,
+    "nombre": "Permiso de Uso de Espacio en Parques Metropolitanos",
+    "categoria": "Eventos y Permisos",
+    "descripcion": "Permite reservar y usar temporalmente áreas de los parques metropolitanos de Quito para eventos deportivos, culturales, comerciales o sociales.  El trámite está dirigido a personas naturales o jurídicas y emite un permiso de uso temporal en los parques administrados por la EPMMOP【790683053417756†L28-L33】.",
+    "url": "https://www.gob.ec/gaddmq/tramites/permiso-uso-espacio-publico-parques-metropolitanos-distrito-metropolitano-quito"
+  },
+  {
+    "id": 18,
+    "nombre": "Certificado de Pago por Daños al Bien Público",
+    "categoria": "Certificados",
+    "descripcion": "Emite un documento que confirma que el ciudadano ha pagado la compensación por daños ocasionados a bienes públicos (infraestructura vial) en Quito.  Este certificado es uno de los requisitos para liberar un vehículo tras un accidente y está dirigido a personas naturales o jurídicas que hayan causado daños【998285320649718†L28-L40】.",
+    "url": "https://www.gob.ec/gaddmq/tramites/certificado-pago-danos-al-publico-distrito-metropolitano-quito"
+  },
+  {
+    "id": 19,
+    "nombre": "Arrendamiento y Renovación de Plazas de Estacionamiento",
+    "categoria": "Estacionamientos",
+    "descripcion": "Ofrece arrendar o renovar plazas de estacionamiento en el Centro Histórico de Quito y la red de parqueaderos de la ciudad, así como reemplazar la tarjeta de acceso por pérdida o deterioro.  Las plazas se asignan según la disponibilidad y se verifica que el solicitante resida o trabaje cerca de la plaza solicitada【558577738537099†L30-L39】.",
+    "url": "https://www.gob.ec/gaddmq/tramites/arrendamiento-primera-vez-renovacion-plazas-estacionamiento-reemplazo-tarjeta-perdida-deterioro-uso-estacionamientos-distrito-metropolitano-quito"
+  },
+  {
+    "id": 20,
+    "nombre": "Registro de TAG para Peaje Oswaldo Guayasamín",
+    "categoria": "Peajes",
+    "descripcion": "Registra el dispositivo TAG para transitar por el peaje de flujo libre Oswaldo Guayasamín en Quito.  El trámite permite circular sin detenerse y evita pagar la tarifa manual de USD 0,40; el TAG es personal y el solicitante debe cargar fotografías de la matrícula, cédula y el dispositivo【781855227342828†L28-L40】.",
+    "url": "https://www.gob.ec/gaddmq/tramites/registro-tag-circulacion-peaje-flujo-libre-oswaldo-guayasamin"
+  },
+  {
+    "id": 21,
+    "nombre": "Alquiler de Zonas BBQ en Parques Metropolitanos",
+    "categoria": "Eventos y Ocio",
+    "descripcion": "Permite reservar las zonas BBQ en parques metropolitanos de Quito para reuniones familiares o sociales.  El trámite está dirigido a personas naturales o jurídicas y se realiza mediante la aplicación móvil \"Quito a tu Alcance\"; cada reserva tiene un costo de 7,19 USD y requiere registrar datos como fecha y hora del evento【607710077547595†L28-L40】【607710077547595†L94-L99】.",
+    "url": "https://www.gob.ec/gaddmq/tramites/alquiler-zonas-bbq-parques-metropolitanos-distrito-metropolitano-quito"
+  },
+  {
+    "id": 22,
+    "nombre": "Certificación de Dirección Correcta",
+    "categoria": "Catastro",
+    "descripcion": "Expide un certificado que acredita la dirección correcta y la nomenclatura predial de un inmueble en el Distrito Metropolitano de Quito.  El trámite está destinado a propietarios de predios o locales comerciales que necesitan un documento oficial con la dirección exacta【27923965692520†L26-L36】.",
+    "url": "https://www.gob.ec/gaddmq/tramites/certificacion-direccion-correcta-distrito-metropolitano-quito"
+  },
+  {
+    "id": 23,
+    "nombre": "Informe de Afectación o Replanteo Vial",
+    "categoria": "Catastro y Vialidad",
+    "descripcion": "Proporciona un informe que muestra la superficie y dimensiones de la afectación preliminar causada por derechos de vía (expresas, arteriales o colectoras) existentes o proyectadas en un predio de Quito.  Se dirige a personas naturales o jurídicas que necesitan conocer la afectación vial según la normativa vigente【779116438360137†L28-L33】【779116438360137†L37-L41】.",
+    "url": "https://www.gob.ec/gaddmq/tramites/informe-afectacion-replanteo-vial-vias-expresas-arteriales-colectoras-distrito-metropolitano-quito-zona-urbana"
+  },
+  {
+    "id": 24,
+    "nombre": "Devolución de Valores por Rotura de Pavimento",
+    "categoria": "Reembolsos",
+    "descripcion": "Gestiona la devolución de los valores pagados por rotura de pavimento cuando la intervención no se realiza o se ejecuta en menor dimensión a la autorizada.  La EPMMOP verifica que no se haya efectuado la rotura y, tras la inspección, devuelve el pago al solicitante【856844100225861†L28-L33】【856844100225861†L37-L40】.",
+    "url": "https://www.gob.ec/gaddmq/tramites/devolucion-valores-rotura-pavimento-distrito-metropolitano-quito"
+  },
+  {
+    "id": 25,
+    "nombre": "Certificado de Intervenciones Ejecutadas por la EPMMOP",
+    "categoria": "Certificados",
+    "descripcion": "Emite un certificado que detalla las intervenciones de obras públicas ejecutadas por la EPMMOP desde 2018 en un área o predio del Distrito Metropolitano de Quito.  Dirigido a personas naturales o jurídicas que necesiten constancia de las intervenciones realizadas en una zona específica【563807696463202†L28-L33】【563807696463202†L35-L38】.",
+    "url": "https://www.gob.ec/gaddmq/tramites/certificado-intervenciones-ejecutadas-epmmop-distrito-metropolitano-quito"
+  }
+]
